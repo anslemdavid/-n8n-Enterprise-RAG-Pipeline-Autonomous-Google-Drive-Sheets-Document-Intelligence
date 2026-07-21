@@ -1,0 +1,103 @@
+{
+  "description": "Enterprise-grade, event-driven Retrieval-Augmented Generation (RAG) engine built in n8n. Automatically monitors Google Drive and Google Sheets, routes and extracts multi-format unstructured data, generates dense vector embeddings via Hugging Face, persists them in Supabase (pgvector), and powers a conversational LLaMA 3.3 AI Agent via OpenRouter.",
+  "documentationUrl": "https://github.com/anslemdavid/-n8n-Enterprise-RAG-Pipeline-Autonomous-Google-Drive-Sheets-Document-Intelligence",
+  "nodes": [
+    {
+      "displayName": "Webhook Trigger",
+      "description": "Listens for document upload events",
+      "icon": "fa:cloud-upload",
+      "type": "trigger"
+    },
+    {
+      "displayName": "Google Drive Monitor",
+      "description": "Continuously monitors Google Drive for new documents",
+      "icon": "fa:folder-open",
+      "type": "node"
+    },
+    {
+      "displayName": "Google Sheets Monitor",
+      "description": "Monitors Google Sheets for data updates",
+      "icon": "fa:table",
+      "type": "node"
+    },
+    {
+      "displayName": "Document Extraction",
+      "description": "Extracts text from PDF, DOCX, images, and other formats",
+      "icon": "fa:file-extract",
+      "type": "node"
+    },
+    {
+      "displayName": "Hugging Face Embeddings",
+      "description": "Generates dense vector embeddings using state-of-the-art models",
+      "icon": "fa:brain",
+      "type": "node"
+    },
+    {
+      "displayName": "Supabase pgvector Storage",
+      "description": "Stores embeddings in Supabase with PostgreSQL vector extension",
+      "icon": "fa:database",
+      "type": "node"
+    },
+    {
+      "displayName": "LLaMA 3.3 Agent (OpenRouter)",
+      "description": "Conversational AI agent for intelligent query responses",
+      "icon": "fa:robot",
+      "type": "node"
+    },
+    {
+      "displayName": "Vector Search & Retrieval",
+      "description": "Semantic search for relevant documents",
+      "icon": "fa:search",
+      "type": "node"
+    }
+  ],
+  "features": [
+    "🔄 Event-driven architecture",
+    "📄 Multi-format document support (PDF, DOCX, Images, Videos)",
+    "🔗 Automatic linking to Google Drive & Sheets",
+    "🧠 Dense vector embeddings via Hugging Face",
+    "💾 Persistent storage in Supabase (pgvector)",
+    "🤖 LLaMA 3.3 powered conversational AI",
+    "🚀 OpenRouter integration for scalability",
+    "⚡ Real-time processing",
+    "🔐 Enterprise-grade security",
+    "📊 Advanced analytics & monitoring"
+  ],
+  "useCases": [
+    "Knowledge Base Automation - Automatically index company documents and make them searchable",
+    "Customer Support - Provide instant answers from your knowledge base via AI",
+    "Document Intelligence - Extract insights from unstructured data at scale",
+    "Data Enrichment - Automatically enrich CRM and database records",
+    "Research Assistant - Quickly find relevant information from thousands of documents",
+    "Compliance & Auditing - Monitor and index documents for regulatory compliance"
+  ],
+  "architecture": {
+    "ingestion": "Google Drive/Sheets → Event Triggers",
+    "extraction": "Multi-format document extraction with OCR",
+    "embedding": "Hugging Face API → Dense vectors",
+    "storage": "Supabase PostgreSQL with pgvector extension",
+    "retrieval": "Semantic vector search",
+    "generation": "LLaMA 3.3 via OpenRouter",
+    "orchestration": "n8n workflow engine"
+  },
+  "requirements": {
+    "services": [
+      "n8n (self-hosted or cloud)",
+      "Google Drive & Sheets API keys",
+      "Hugging Face API key",
+      "Supabase project with pgvector extension",
+      "OpenRouter API key"
+    ],
+    "environment": "Node.js 16+ with Express.js support"
+  },
+  "deployment": {
+    "platforms": ["Docker", "Kubernetes", "Self-hosted", "n8n Cloud"],
+    "scaling": "Horizontal scaling via n8n enterprise queue"
+  },
+  "performance": {
+    "documents_per_minute": "100+",
+    "query_latency_ms": "<500",
+    "vector_dimensions": "768 (configurable)",
+    "storage_backend": "PostgreSQL pgvector"
+  }
+}

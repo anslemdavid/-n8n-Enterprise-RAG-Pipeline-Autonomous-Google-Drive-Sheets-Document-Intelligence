@@ -1,0 +1,34 @@
+{
+  "name": "n8n-enterprise-rag-pipeline",
+  "version": "1.0.0",
+  "description": "Enterprise-grade RAG engine for document intelligence using n8n, Hugging Face, Supabase, and LLaMA",
+  "main": "index.js",
+  "scripts": {
+    "start": "n8n start",
+    "dev": "n8n start --tunnel",
+    "build": "echo 'n8n workflow - no build needed'",
+    "test": "echo 'Testing n8n workflow'"
+  },
+  "keywords": [
+    "n8n",
+    "RAG",
+    "document-intelligence",
+    "vector-embeddings",
+    "semantic-search",
+    "LLaMA",
+    "Supabase",
+    "pgvector"
+  ],
+  "author": "Anslem David Musedde",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "n8n": "^1.0.0",
+    "@n8n/n8n-core": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
