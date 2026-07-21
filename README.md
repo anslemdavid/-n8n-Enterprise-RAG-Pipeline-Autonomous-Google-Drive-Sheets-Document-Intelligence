@@ -1,0 +1,2 @@
+# -n8n-Enterprise-RAG-Pipeline-Autonomous-Google-Drive-Sheets-Document-Intelligence
+An enterprise-grade, event-driven Retrieval-Augmented Generation (RAG) engine built in n8n. Automatically monitors Google Drive and Google Sheets, routes and extracts multi-format unstructured data, generates dense vector embeddings via Hugging Face, persists them in Supabase (pgvector), and powers a conversational LLaMA 3.3 AI Agent via OpenRouter
